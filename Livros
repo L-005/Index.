@@ -1,0 +1,122 @@
+HTTP
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letícia Feitosa – Reviews de Livros 📚</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #ffb6c1, #add8e6, #98fb98);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.8);
+      border-bottom: 3px solid #ff69b4;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #ff1493;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #444;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #ff1493;
+      border-bottom: 2px solid #ff69b4;
+      padding-bottom: 0.5rem;
+    }
+
+    .review {
+      margin-bottom: 2rem;
+      background: #fff;
+      border-left: 6px solid #ff69b4;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+    }
+
+    .review h3 {
+      margin-top: 0;
+      color: #ff1493;
+    }
+
+    .review p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #333;
+      background: rgba(255, 255, 255, 0.8);
+      border-top: 3px solid #ff69b4;
+    }
+
+    footer a {
+      color: #ff1493;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Letícia Feitosa</h1>
+    <p>Bem-vindo(a) ao meu cantinho de reviews literários! 💕📖</p>
+  </header>
+
+  <main>
+    <h2>Últimas Reviews</h2>
+
+    <div class="review">
+      <h3>✨ Orgulho e Preconceito – Jane Austen</h3>
+      <p>
+        Um clássico que nunca envelhece! A escrita afiada de Austen e o romance entre Elizabeth e Darcy são simplesmente inesquecíveis. Um livro sobre amor, orgulho e redenção.
+      </p>
+    </div>
+
+    <div class="review">
+      <h3>🌙 A Menina que Roubava Livros – Markus Zusak</h3>
+      <p>
+        Narrado pela Morte, este livro mistura emoção e poesia. A força da leitura e da amizade em tempos sombrios é o que mais toca o coração.
+      </p>
+    </div>
+
+    <div class="review">
+      <h3>💫 Verity – Colleen Hoover</h3>
+      <p>
+        Um thriller psicológico cheio de reviravoltas! Hoover mostra um lado mais sombrio de sua escrita — impossível parar de ler até o final.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 por Letícia Feitosa | Feito com 💖 e muitos livros</p>
+    <p>
+      
+  </footer>
+</body>
+</html>
